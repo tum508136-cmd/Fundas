@@ -1,0 +1,41 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Taller CamBy · Fundas para instrumentos hechas a medida{% endblock %}</title>
+    <meta name="description" content="{% block description %}Fundas para instrumentos musicales hechas a medida y sobre encargo. Cada funda se cose para un solo instrumento.{% endblock %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Rozha+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/estilos.css' %}">
+{% block extra_head %}{% endblock %}
+</head>
+<body>
+
+    <header class="site-header">
+        <a class="logo" href="/">Fundas CamBy</a>
+        <nav aria-label="Principal">
+            <a href="/#nosotros">Sobre nosotros</a>
+            <a href="/#servicios">Servicios</a>
+            <a href="/#encargo">Por encargo</a>
+            <a href="/#medidas">Toma de medidas</a>
+            <a href="/#pagos">Pagos</a>
+            <a href="/#contacto" class="btn btn-small">Pedir presupuesto</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <p>Fundas CamBy · Fundas a medida para instrumentos musicales</p>
+        <p>hola@tallersurco.com</p>
+    </footer>
+
+    {% block extra_js %}{% endblock %}
+</body>
+</html>
